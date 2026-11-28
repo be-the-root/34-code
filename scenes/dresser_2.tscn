@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dtcm2qqohwcim"]
+
+[ext_resource type="PackedScene" uid="uid://c5maqyp6d7vmu" path="res://Kyle Fuji/Models/dresser2.fbx" id="1_tju33"]
+[ext_resource type="Texture2D" uid="uid://ccsqluwcly236" path="res://Textures/wood_table_diff_2k.jpg" id="2_ab3sb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fpun6"]
+albedo_texture = ExtResource("2_ab3sb")
+heightmap_enabled = true
+refraction_enabled = true
+uv1_scale = Vector3(-17.665, -17.665, -17.665)
+uv1_offset = Vector3(4.23, 0, 0)
+uv2_scale = Vector3(1.075, 1.075, 1.075)
+
+[node name="dresser2" unique_id=1981250928 instance=ExtResource("1_tju33")]
+
+[node name="Dresser2" parent="." index="0" unique_id=582904494]
+surface_material_override/0 = SubResource("StandardMaterial3D_fpun6")
